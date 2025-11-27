@@ -1,0 +1,27 @@
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+df=student_data
+sns.scatterplot(x=df['CGPA'], y=df['ResumeScore'], hue=df['Placed'])
+
+df.shape
+df.info
+df.describe
+from sklearn.linear_model import Perceptron 
+p=Perceptron()
+x=df.drop('Placed',axis=1)
+x
+y=df['Placed']
+p.fit(x,y)
+p.coef_  #array([[-66.07, -86.3 ]])
+
+from mlxtend.plotting import plot_decision_regions
+plot_decision_regions(x.values,y.values,clf=p)
+plot_decision_regions(x.values,y.values,clf=p,legend=2)
+w1,w2=p.coef_[0]
+b=p.intercept_
+
+
+
