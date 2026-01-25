@@ -5,5 +5,83 @@ step 1 y=mx+b
      3 log loss
      4 optimzers = for achieving global min points 
 
+limitation of perceptron 
+ 1 use stp function in 1950 
 
+ANN ARTIFICIAL NURAL NETWORK 
+  hidden neuron z) = x1w1+x2w2+...b                             -- z = sum of wx+b 
+               z = 1.6
+sigma activation function with forward propag )= 1/1+e^-z   0 to 1              sigma = hidden layer "x" value * "w" in next layr
+
+Forward Propagation: Input data flows forward through neural network layers via weighted sums and activation
+                    functions to produce predictions (feedforward, weights, activations, layers).
+ANN: Brain-inspired network of interconnected nodes (neurons, layers, weights, activation) that learns patterns from data for predictions and classification.
+​Perceptron: Simplest artificial neuron that classifies inputs using weighted sum and threshold (binary classification, weights, bias, step function).
+Loss Function: Mathematical measure of prediction error between model output and true labels, minimized during training (MSE, cross-entropy, error, optimization).
+
+BACKWARD PROPAGATION
+weight new = Wold -learning rate * drivativ of e r to Wold 
+Backpropagation: Algorithm that calculates gradients by propagating errors backward through network layers 
+                 to update weights via gradient descent (chain rule, error minimization, weight update)
+
+optimizers like gradient decent
+1 epoch =  1for and 1 backward propagation
+we do epoch until we get global min point with highest accuracy
+
+Sigmoid: Converts any input to 0-1 range with S-curve (binary classification, smooth gradient).
+vanishing gradient problem occurs in sigmoid when backpropagation when gradients {small updates to adjust weights } beomes so 
+          tiny that earlier layer of deep nural stop learning 
+
+Activation Functions Types: 
+linear
+
+Sigmoid (0-1 output)  due to grad dec relu prefered 
+
+ReLU (only 0 to +ve ),blockd -ve values by turning thm into 0's 
+
+Leaky ReLU (small negative slope) --> 0.01*x i/p --- relu 0 value creates dead neuron so leaky relu gives 
+                                      smallest value 
+
+PRelu Activation function :--> instead of fixing leak , model says i learn best leak myself 
+
+swish
+
+Tanh (-1 to 1), 
+
+Softmax (probabilities) 
+​
+loss function
+
+rgression { mean squared error , mean absolut rror , hubr loss , msle}
+classification { binary /classification croos entropy , }
+
+batch size : Number of training samples processed together before model weight update (mini-batch, memory, gradient stability).
+             {no of rows updated}
+          
+Optimizers: Algorithms that adjust neural network weights to minimize loss (SGD, Adam, RMSprop, momentum, learning rate).
+            simple --> grad decent
+            1 epoch 1 lakh rows data so required larg ram 
+            
+Stochastic Gradient Descent (SGD): Updates model weights using gradients from single samples or
+                                   mini-batches instead of entire dataset (random sampling, fast updates).
+
+momentum with sgd momentum = mass * velocity
+
+adaptive grad decent : AdaGrad: Adaptive gradient descent that adjusts learning rate per parameter based on past gradients (sparse data, decreasing LR).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+​
 
