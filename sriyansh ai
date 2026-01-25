@@ -1,1 +1,9 @@
+Deep Learning (DL): ML using deep neural networks that automatically learn features from data (layers, neurons, patterns).
+
+step 1 y=mx+b 
+     2 sigmoid function = above strt line curved into curved lines
+     3 log loss
+     4 optimzers = for achieving global min points 
+
+
 
