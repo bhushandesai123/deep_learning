@@ -97,12 +97,22 @@ Max Pooling: Takes highest value from window (preserves strong features).
 Average Pooling: Takes average value from window (smooths features).
 Global Pooling: Reduces entire map to one value (final layers).
 
+ANN: Tabular data classification (loan approval, fraud detection).
+CNN: Image recognition (cat/dog classification, face detection).
+RNN: Sequential data prediction (stock prices, text generation).
 
+RNN :--> 
+RNN over ANN: RNN handles sequential/time-series data with memory of previous inputs; ANN treats each input
+              independently (NLP, stock prediction vs static data).
+-  text i/p may change  in rnn
+-  high ram required for ann
+-  sematic meaning cant be captured meaning of words 
+-  ann feed forward rnn feedback network 
+   ANN (Feedforward): Data flows one-way from input → hidden → output (no loops).
+   RNN (Feedback): Loops connect outputs back to inputs for sequential memory (time series, text).
+-  rnn less weight for same hidden layer 
 
-
-
-
-
+rnn converts word to token 
 
 
 
