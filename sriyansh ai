@@ -70,6 +70,34 @@ momentum with sgd momentum = mass * velocity
 adaptive grad decent : AdaGrad: Adaptive gradient descent that adjusts learning rate per parameter based on past gradients (sparse data, decreasing LR).
 
 
+SHRIYANS AI CNN: -->
+*  why ccn 
+-  ann problm =  very big compute power required due to large block 
+-  overfiiting = 
+
+* cnn layers 
+1 convulation 
+2 pulling 
+3 convo +pulling
+4 fully connected = decision maker 
+
+1 convulation 
+Padding: Adds zeros around image edges to preserve size after convolution (valid, same, zero-padding).
+Strides: Filter step size during convolution (downsampling, spatial reduction, stride=1/2 common).
+
+2 Pooling: Shrinks feature maps by taking max or average values from small regions (MaxPool, AvgPool).
+types : max and min and avg pooling 
+simply dominant featurs are captured 
+
+CNN Pooling Revision
+Pooling: Shrinks feature maps by taking max/average from regions (downsampling, invariance).
+
+Types:
+Max Pooling: Takes highest value from window (preserves strong features).
+Average Pooling: Takes average value from window (smooths features).
+Global Pooling: Reduces entire map to one value (final layers).
+
+
 
 
 
