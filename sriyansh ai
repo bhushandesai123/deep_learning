@@ -112,7 +112,37 @@ RNN over ANN: RNN handles sequential/time-series data with memory of previous in
    RNN (Feedback): Loops connect outputs back to inputs for sequential memory (time series, text).
 -  rnn less weight for same hidden layer 
 
-rnn converts word to token 
+1hr:18 minute 
+rnn converts word to token =1 word
+1 word get any number like [3] and this [3] converted into 16 points 
+batch size =no. of lines
+
+*  problems with rnn 
+-  long term memory weak 
+-  sequential process low 
+
+LSTM LONG + SHORT TERM MEMORY 
+LSTM: Advanced RNN with gates (forget, input, output) that remembers long-term patterns in sequences
+      (solves vanishing gradient).
+
+LSTM Gates:
+Forget Gate: Decides what info to discard from memory (0=forget, 1=keep)
+Input Gate: Decides what new info to store in memory
+Output Gate: Decides what to output as hidden state
+
+GRU
+-  there was problem with lstm - 
+   complex architecture
+   time complexity
+   lstm has 3gates gru has 2 gates 
+
+
+
+
+
+
+
+
 
 
 
